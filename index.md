@@ -1,6 +1,7 @@
 ---
 title: Home
 ---
+[Home](index.html) | [Projects](projects.html) | [Contact](contact.html)
 
 # [Ike Tettey Ankrah]
 
